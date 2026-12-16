@@ -7,7 +7,7 @@
 
 ## Application Preview
 
-![Employee Management System Dashboard](screenshots/dashboard.png)
+![Employee Management System Dashboard](screenshots/Dashboard.png)
 
 
 # Employee Management System
