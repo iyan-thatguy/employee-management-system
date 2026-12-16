@@ -1,4 +1,10 @@
 
+## Project Links
+
+- **Live Demo:** https://employee-management-system-ouq7.onrender.com/
+- **GitHub Repository:** https://github.com/iyan-thatguy/employee-management-system
+- **API Documentation:** https://employee-management-system-ouq7.onrender.com/docs
+
 # Employee Management System
 
 A full-stack Employee Management System built using Python, FastAPI, SQLite, HTML, CSS, and JavaScript.
