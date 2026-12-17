@@ -117,6 +117,9 @@ http://127.0.0.1:8000/docs
 ```bash
 py -m pytest -v
 ```
+## Upcoming Improvements
+
+- Add advanced employee search and filtering.
 
 ## Future Improvements
 
